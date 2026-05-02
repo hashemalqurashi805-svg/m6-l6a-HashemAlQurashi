@@ -1,0 +1,10 @@
+Language,Model,Entity,Type
+en,spaCy,Jordan,GPE
+en,spaCy,United States,GPE
+en,Hugging Face,Jordan,GPE
+en,Hugging Face,United States,GPE
+ar,spaCy,تؤثر,PERSON
+ar,Hugging Face,,ORG
+ar,Hugging Face,المناخ,ORG
+ar,Hugging Face,الأردن,GPE
+ar,Hugging Face,الولايات المتحدة,GPE
